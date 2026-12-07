@@ -122,11 +122,54 @@ site-header { display: block; position: relative; z-index: 100; background: tran
   transition: color 150ms ease;
 }
 .nav-links a[aria-current="page"] { color: var(--accent); }
-@media (max-width: 560px) {
-  .nav-long { display: none; }
-  .nav-links { gap: var(--sp-md); }
-  .nav-links a { font-size: 15px; }
-  .site-nav .logo svg { height: 16px; }
+
+/* Menu button (three lines, turns into an X) and the full-screen menu.
+   Shown when the links no longer fit: tablets and phones. */
+.menu-toggle {
+  display: none; position: relative;
+  width: 32px; height: 32px; padding: 0; margin: 0;
+  background: none; border: 0; cursor: pointer; color: var(--ink);
+}
+.menu-toggle span {
+  position: absolute; left: 6px; right: 6px; height: 2px; background: currentColor;
+  transition: transform 200ms ease, opacity 150ms ease;
+}
+.menu-toggle span:nth-child(1) { top: 9px; }
+.menu-toggle span:nth-child(2) { top: 15px; }
+.menu-toggle span:nth-child(3) { top: 21px; }
+.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+.menu-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.site-menu {
+  position: fixed; inset: 0; z-index: -1;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding-top: 72px; padding-bottom: var(--sp-xl);
+  background: var(--paper);
+  opacity: 0; transition: opacity 200ms ease;
+  overflow-y: auto;
+}
+.site-menu.is-open { opacity: 1; }
+.site-menu[hidden] { display: none; }
+.site-menu-links { display: flex; flex-direction: column; gap: var(--sp-sm); padding-top: var(--sp-xl); }
+.site-menu-links a {
+  font-family: "Takeaways", var(--font-sans);
+  font-size: clamp(44px, 13vw, 76px); line-height: 1.05;
+  color: var(--ink); text-decoration: none;
+  transform: translateY(8px); transition: transform 250ms ease, color 150ms ease;
+}
+.site-menu.is-open .site-menu-links a { transform: none; }
+.site-menu-links a[aria-current="page"], .site-menu-links a:hover { color: var(--accent); }
+.site-menu-foot { color: var(--ink-60); }
+.menu-open, .menu-open body { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .site-menu, .site-menu-links a, .menu-toggle span { transition: none; }
+}
+@media (max-width: 720px) {
+  .nav-links { gap: var(--sp-sm); }
+  .nav-links > a { display: none; }
+  .menu-toggle { display: inline-flex; }
 }
 
 .theme-toggle {
@@ -394,6 +437,7 @@ site-footer { display: block; }
 
 /* Generative art archive: square artworks */
 .project-grid--square .project-thumb { aspect-ratio: 1 / 1; }
+.project-grid--poster .project-thumb { aspect-ratio: 1414 / 2000; }
 .archive-intro { padding-bottom: var(--sp-xl); }
 .archive-hint { margin-bottom: var(--sp-lg); }
 .archive-credit { margin-top: var(--sp-xl); }
@@ -460,6 +504,10 @@ site-footer { display: block; }
 /* One media item per row, 16:9 (e.g. Metro Map) */
 .media-grid--wide { grid-template-columns: 1fr; }
 .media-grid--wide .media-item { aspect-ratio: 16 / 9; }
+/* Two columns at each item's own proportions (e.g. explorations) */
+.media-grid--natural { align-items: start; }
+.media-grid--natural .media-item { aspect-ratio: auto; }
+.media-grid--natural .media-item img, .media-grid--natural .media-item video { height: auto; }
 
 /* ==========================================================================
    PROJECT NAV (top of project detail pages — Prev · All work · Next)

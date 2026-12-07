@@ -6,6 +6,16 @@ class SiteHeader extends HTMLElement {
     const isBlog = /\/blog(\/|$)/.test(location.pathname);
     const isLog = /\/log(\.html)?$/.test(location.pathname);
     const isGen = /\/(generative-art(\.html)?|fxhash\/.*)$/.test(location.pathname);
+    const isExp = /\/explorations(\.html)?$/.test(location.pathname) || document.querySelector('meta[name="section"]')?.content === 'explorations';
+    const links = [
+      { href: './', label: 'work', on: !isAbout && !isBlog && !isLog && !isGen && !isExp },
+      { href: './generative-art.html', label: 'generative art', on: isGen },
+      { href: './explorations.html', label: 'explorations', on: isExp },
+      { href: './blog/', label: 'blog', on: isBlog },
+      { href: './log.html', label: 'log', on: isLog },
+      { href: './about.html', label: 'about', on: isAbout },
+    ];
+    const cur = (l) => (l.on ? ' aria-current="page"' : '');
     this.innerHTML = `
       <nav class="site-nav container">
         <a class="logo" href="./" aria-label="lomz — home">
@@ -17,17 +27,20 @@ class SiteHeader extends HTMLElement {
           </svg>
         </a>
         <div class="nav-links">
-          <a href="./"${!isAbout && !isBlog && !isLog && !isGen ? ' aria-current="page"' : ''}>work</a>
-          <a href="./generative-art.html" aria-label="Generative art"${isGen ? ' aria-current="page"' : ''}><span class="nav-long">generative </span>art</a>
-          <a href="./blog/"${isBlog ? ' aria-current="page"' : ''}>blog</a>
-          <a href="./log.html"${isLog ? ' aria-current="page"' : ''}>log</a>
-          <a href="./about.html"${isAbout ? ' aria-current="page"' : ''}>about</a>
+          ${links.map((l) => `<a href="${l.href}"${cur(l)}>${l.label}</a>`).join('\n          ')}
           <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
           </button>
+          <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
         </div>
       </nav>
+      <div class="site-menu" id="site-menu" hidden>
+        <nav class="site-menu-links container" aria-label="Menu">
+          ${links.map((l) => `<a href="${l.href}"${cur(l)}>${l.label}</a>`).join('\n          ')}
+        </nav>
+        <p class="site-menu-foot container caption"><a href="mailto:stihilus@gmail.com">stihilus@gmail.com</a> · Belgrade, Serbia</p>
+      </div>
     `;
 
     this.querySelector('.theme-toggle').addEventListener('click', () => {
@@ -35,6 +48,31 @@ class SiteHeader extends HTMLElement {
       document.documentElement.setAttribute('data-theme', next);
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
+
+    // Full-screen menu for screens too narrow for the links
+    const toggle = this.querySelector('.menu-toggle');
+    const menu = this.querySelector('.site-menu');
+    const setOpen = (open) => {
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      document.documentElement.classList.toggle('menu-open', open);
+      if (open) {
+        menu.hidden = false;
+        void menu.offsetHeight; // apply the hidden state first so the fade-in runs
+        menu.classList.add('is-open');
+        menu.querySelector('a').focus({ preventScroll: true });
+      } else {
+        menu.classList.remove('is-open');
+        menu.hidden = true;
+      }
+    };
+    toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); }
+    });
+    // Leaving the narrow layout (rotating a tablet, resizing) closes the menu
+    matchMedia('(min-width: 721px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
   }
 }
 customElements.define('site-header', SiteHeader);

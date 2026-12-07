@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moving Posters 01 — Lomz</title>
+  <meta name="description" content="Moving Posters 01 — a generative poster exploring how typography and dithering work together. By Lomz." />
+  <meta name="section" content="explorations" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Moving Posters 01 — Lomz" />
+  <meta property="og:description" content="Moving Posters 01 — a generative poster exploring how typography and dithering work together. By Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/moving-posters-01-03.webp" />
+  <meta property="og:url" content="https://lomz.net/moving-posters-01.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Moving Posters 01 — Lomz" />
+  <meta name="twitter:description" content="Moving Posters 01 — a generative poster exploring how typography and dithering work together. By Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/moving-posters-01-03.webp" />
+</head>
+<body>
+
+  <site-header></site-header>
+
+  <main>
+    <nav class="project-nav container" aria-label="Explorations navigation">
+      <a class="project-nav-link" href="./explorations.html">&lt; Explorations</a>
+    </nav>
+
+    <section class="project container">
+      <div class="split-head">
+        <h1 class="about-lead display-md">Moving Posters 01</h1>
+        <div class="about-body body-lg">
+          <p class="caption">07.12.2026.</p>
+          <p>A generative poster where I explored how typography and dithering work together.</p>
+
+          <div class="project-links">
+            <span class="meta-label">Project links</span>
+            <div class="project-links-list">
+              <a href="./explorations/poster-1/" target="_blank" rel="noopener">Make your own poster ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA: two columns, natural proportions; videos first -->
+    <section class="project-media container">
+      <div class="media-grid media-grid--natural">
+        <figure class="media-item"><video src="./assets/moving-posters-01-video-01.mp4" poster="./assets/moving-posters-01-05.webp" autoplay loop muted playsinline aria-label="Moving poster animating: dithered shapes flowing over the type"></video></figure>
+        <figure class="media-item"><video src="./assets/moving-posters-01-video-02.mp4" autoplay loop muted playsinline aria-label="Another moving poster animating"></video></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-01-01.webp" alt="Moving Posters 01 in full screen: the Lowend poster in the Acid palette on a grid background" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-01-02.webp" alt="Moving Posters 01 with its panel: the poster lines, palettes Acid, Mono and Night, and sliders for pixel, grid, density, scale and speed" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-01-03.webp" alt="Lowend poster in the Night palette: white type, yellow and grey dithered shapes on black" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-01-04.webp" alt="Lowend poster in the Mono palette: black type and grey dithered shapes on light paper" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-01-05.webp" alt="Monolith Residency poster in the Acid palette" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-01-06.webp" alt="Phase Label Night poster in the Acid palette" loading="lazy" /></figure>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+</body>
+</html>

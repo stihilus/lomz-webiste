@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moving Posters — 01</title>
+  <meta name="description" content="Moving poster generator: grid, typography and an animated noise layer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="panel">
+    <header class="head">
+      <span>Moving Posters</span>
+      <span>No. 01</span>
+    </header>
+
+    <div class="fields" id="fields"></div>
+    <div class="add-row">
+      <button class="add" id="add" type="button" aria-label="Add line">+</button>
+      <button class="random" id="random" type="button" title="New random event (R)">Random</button>
+    </div>
+
+    <section class="controls">
+      <div class="palettes" id="palettes" role="radiogroup" aria-label="Palette"></div>
+      <label class="range"><span>Pixel</span><input type="range" id="pixel" min="1" max="8" step="1"><output></output></label>
+      <label class="range"><span>Grid</span><input type="range" id="grid" min="12" max="40" step="2"><output></output></label>
+      <label class="range"><span>Density</span><input type="range" id="density" min="0" max="1" step="0.001"><output></output></label>
+      <label class="range"><span>Scale</span><input type="range" id="scale" min="0" max="1" step="0.001"><output></output></label>
+      <label class="range"><span>Speed</span><input type="range" id="speed" min="0" max="1" step="0.001"><output></output></label>
+    </section>
+
+    <section class="actions">
+      <button type="button" id="shuffle">Shuffle</button>
+      <button type="button" id="play">Pause</button>
+      <button type="button" id="png">PNG</button>
+      <button type="button" id="rec"><span class="dot"></span><span class="label">Rec</span></button>
+    </section>
+  </aside>
+
+  <main class="stage" id="stage">
+    <canvas id="poster" aria-label="Animated poster"></canvas>
+    <div class="meta meta-tl">Grid / Type / Noise</div>
+    <div class="meta meta-br">Hover poster · Space pause · S shuffle · R random · Enter new line</div>
+  </main>
+
+  <noscript><p class="noscript">This tool needs JavaScript.</p></noscript>
+  <script src="main.js"></script>
+</body>
+</html>
