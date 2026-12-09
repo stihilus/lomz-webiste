@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moving Posters — 02</title>
+  <meta name="description" content="Poster generator: forms picked out of old paintings, printed as dither, with type written over them.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="collage">
+
+  <main class="stage">
+    <canvas id="poster" width="1240" height="1754"></canvas>
+  </main>
+
+  <aside class="panel">
+    <header>
+      <h1>Poster Generator</h1>
+      <p>A4 / generative / techno</p>
+    </header>
+
+    <section>
+      <div class="row">
+        <button id="btn-new" class="primary">New poster</button>
+        <button id="btn-replay">Replay</button>
+        <button id="btn-end">End</button>
+      </div>
+      <label><span>Seed</span><input type="number" id="seed" min="1" step="1"></label>
+    </section>
+
+    <section>
+      <h2>Image</h2>
+      <label><span>Source</span><select data-key="image" id="image-select"></select></label>
+      <label><span>Placement</span>
+        <select data-key="fit">
+          <option value="random">Random</option>
+          <option value="fill">Fill page</option>
+          <option value="fit">Full width band</option>
+        </select>
+      </label>
+      <label><span>Darken</span><input type="range" data-key="dim" min="0" max="0.8" step="0.01"><output></output></label>
+      <label class="file"><span>Try another</span><input type="file" id="file" accept="image/*"></label>
+    </section>
+
+    <section>
+      <h2>Pieces</h2>
+      <label><span>Mode</span>
+        <select data-key="mode">
+          <option value="collage">Dither collage</option>
+          <option value="trail">Trail</option>
+        </select>
+      </label>
+
+      <label class="m-collage"><span>Dither collages</span><input type="range" data-key="pieces" min="0" max="12" step="1"><output></output></label>
+      <label class="m-collage"><span>Copies each</span><input type="range" data-key="copies" min="0" max="6" step="1"><output></output></label>
+      <label class="m-collage"><span>Pixel size</span><input type="range" data-key="cell" min="2" max="20" step="1"><output></output></label>
+      <label class="m-collage"><span>Dither</span>
+        <select data-key="dither">
+          <option value="random">Mixed</option>
+          <option value="bayer">Bayer</option>
+          <option value="atkinson">Atkinson</option>
+        </select>
+      </label>
+      <label class="m-collage"><span>Flat blocks</span><input type="range" data-key="blocks" min="0" max="8" step="1"><output></output></label>
+      <label class="m-collage"><span>Type gap</span><input type="range" data-key="gap" min="0" max="40" step="1"><output></output></label>
+      <label class="m-collage"><span>Markers</span>
+        <select data-key="hud">
+          <option value="build">While building</option>
+          <option value="keep">Keep boxes on poster</option>
+          <option value="off">Off</option>
+        </select>
+      </label>
+
+      <label class="m-trail"><span>Shape</span>
+        <select data-key="shape">
+          <option value="random">Random</option>
+          <option value="cut">Angular</option>
+          <option value="blob">Blob</option>
+          <option value="pixel">Pixel</option>
+        </select>
+      </label>
+      <label class="m-trail"><span>Path</span>
+        <select data-key="path">
+          <option value="random">Random</option>
+          <option value="wander">Wander</option>
+          <option value="snake">Snake</option>
+          <option value="loops">Loops</option>
+        </select>
+      </label>
+      <label class="m-trail"><span>Path length</span><input type="range" data-key="points" min="2" max="16" step="1"><output></output></label>
+      <label class="m-trail"><span>Trail step</span><input type="range" data-key="spacing" min="0" max="1" step="0.01"><output></output></label>
+      <label class="m-trail"><span>Weave</span><input type="range" data-key="weave" min="0" max="1" step="0.01"><output></output></label>
+
+      <label class="m-collage"><span>Size</span><input type="range" data-key="cSize" min="0.06" max="0.4" step="0.005"><output></output></label>
+      <label class="m-collage"><span>Rotation</span><input type="range" data-key="cSpin" min="0" max="1" step="0.01"><output></output></label>
+      <label class="m-collage"><span>Scale drift</span><input type="range" data-key="cDrift" min="0" max="1" step="0.01"><output></output></label>
+      <label class="m-trail"><span>Size</span><input type="range" data-key="size" min="0.06" max="0.4" step="0.005"><output></output></label>
+      <label class="m-trail"><span>Rotation</span><input type="range" data-key="spin" min="0" max="1" step="0.01"><output></output></label>
+      <label class="m-trail"><span>Scale drift</span><input type="range" data-key="drift" min="0" max="1" step="0.01"><output></output></label>
+      <label><span>Over text</span><input type="range" data-key="over" min="0" max="1" step="0.01"><output></output></label>
+      <label><span>Duration s</span><input type="range" data-key="duration" min="3" max="30" step="0.5"><output></output></label>
+      <div class="row"><button id="btn-motion">New selection</button></div>
+    </section>
+
+    <section>
+      <h2>Type</h2>
+      <label><span>Layout</span>
+        <select data-key="layout">
+          <option value="random">Random</option>
+          <option value="stack">Stack</option>
+          <option value="headline">Headline</option>
+          <option value="vertical">Vertical</option>
+        </select>
+      </label>
+      <label><span>Title</span><input type="text" data-text="title"></label>
+      <label class="tall"><span>Line up</span><textarea data-text="lineup" rows="5"></textarea></label>
+      <label><span>Venue</span><input type="text" data-text="venue"></label>
+      <label><span>Address</span><input type="text" data-text="address"></label>
+      <label><span>Date</span><input type="text" data-text="date"></label>
+      <label><span>Notes</span><input type="text" data-text="notes"></label>
+      <div class="row"><button id="btn-text">New text</button></div>
+    </section>
+
+    <section>
+      <h2>Color</h2>
+      <div class="swatches">
+        <label><input type="color" data-color="title"><span>Title</span></label>
+        <label><input type="color" data-color="text"><span>Text</span></label>
+        <label><input type="color" data-color="accent"><span>Accent</span></label>
+      </div>
+      <label><span>Vivid</span><input type="range" data-key="vivid" min="0" max="1" step="0.01"><output></output></label>
+      <label><span>Grain</span><input type="range" data-key="grain" min="0" max="0.5" step="0.01"><output></output></label>
+      <div class="row"><button id="btn-colors">Shuffle from image</button></div>
+    </section>
+
+    <section>
+      <h2>Export</h2>
+      <label><span>PNG size</span>
+        <select data-key="pngScale">
+          <option value="1">1240 x 1754</option>
+          <option value="2">2480 x 3508 (A4 300 dpi)</option>
+        </select>
+      </label>
+      <div class="row">
+        <button id="btn-png">Save PNG</button>
+        <button id="btn-video">Record video</button>
+      </div>
+      <p id="status" class="status"></p>
+    </section>
+
+    <footer>Space: replay / N: new poster</footer>
+  </aside>
+
+  <script src="script.js"></script>
+  <script data-goatcounter="https://lomz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

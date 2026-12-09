@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moving Posters 02 — Lomz</title>
+  <meta name="description" content="Moving Posters 02 — a generative poster that picks forms out of old paintings, prints them as dither and writes the event over them. By Lomz." />
+  <meta name="section" content="explorations" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Moving Posters 02 — Lomz" />
+  <meta property="og:description" content="Moving Posters 02 — a generative poster that picks forms out of old paintings, prints them as dither and writes the event over them. By Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/moving-posters-02-02.webp" />
+  <meta property="og:url" content="https://lomz.net/moving-posters-02.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Moving Posters 02 — Lomz" />
+  <meta name="twitter:description" content="Moving Posters 02 — a generative poster that picks forms out of old paintings, prints them as dither and writes the event over them. By Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/moving-posters-02-02.webp" />
+</head>
+<body>
+
+  <site-header></site-header>
+
+  <main>
+    <nav class="project-nav container" aria-label="Explorations navigation">
+      <a class="project-nav-link" href="./explorations.html">&lt; Explorations</a>
+    </nav>
+
+    <section class="project container">
+      <div class="split-head">
+        <h1 class="about-lead display-md">Moving Posters 02</h1>
+        <div class="about-body body-lg">
+          <p class="caption">09.12.2026.</p>
+          <p>A generative poster that builds itself out of an old painting. It looks at the picture, picks out a few forms, prints them as dither and then writes the event over them.</p>
+          <p>Every poster starts with a painting and a cross-hair. The cross-hair lands on a random point, and from that point a selection grows outward, pixel by pixel, for as long as the colors stay close. Where the color jumps, the form ends. What it catches is rarely a whole figure. It is a shoulder, a cloud, a piece of a dog.</p>
+          <p>The selection gets a box, a number and a name, the way a vision system marks what it sees, and it is printed back onto the painting as black and white dither. Then the same thing happens again somewhere else, with a different pixel size and a different dither each time. Some pieces are copied and placed once more, under or over the letters.</p>
+          <p>In between, the type writes itself in: the title, the line up, the venue and the date, in a pale tone taken from the painting. The events are made up. Every poster comes from a seed, so the same number always gives the same poster, and the next number gives one I have not seen yet.</p>
+
+          <div class="project-links">
+            <span class="meta-label">Project links</span>
+            <div class="project-links-list">
+              <a href="./explorations/poster-2/" target="_blank" rel="noopener">Make your own poster ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA: two columns, natural proportions; the two videos share the first row -->
+    <section class="project-media container">
+      <div class="media-grid media-grid--natural">
+        <figure class="media-item"><video src="./assets/moving-posters-02-video-01.mp4" poster="./assets/moving-posters-02-video-01-poster.webp" autoplay loop muted playsinline aria-label="Flux poster building itself: a cross-hair picks forms out of a painting of two mastiffs in the snow, each one turns into dither, then the type writes itself in"></video></figure>
+        <figure class="media-item"><video src="./assets/moving-posters-02-video-02.mp4" poster="./assets/moving-posters-02-video-02-poster.webp" autoplay loop muted playsinline aria-label="Puls poster building itself over a landscape with a castle"></video></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-02-01.webp" alt="Eisen poster: dithered pieces of two mastiffs in the snow, each one boxed and labeled, with the title set vertically" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-02-02.webp" alt="Ferrum poster: dithered figures picked out of a dark painting of swimmers on a pier, under a large title" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-02-03.webp" alt="Tiha zona poster: a skater in a black hat, partly turned to dither, with the title spread across the page" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/moving-posters-02-04.webp" alt="Oktan poster: dithered clouds and trees over a landscape with a castle, with the title set vertically" loading="lazy" /></figure>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+</body>
+</html>
