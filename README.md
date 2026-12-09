@@ -19,6 +19,7 @@ Live at [lomz.net](https://lomz.net).
 ├── components/                 # Vanilla Web Components (zero dependencies)
 │   ├── header.js               #   <site-header> — top nav + theme toggle
 │   ├── footer.js               #   <site-footer> — full-bleed contact footer
+│   ├── analytics.js            #   GoatCounter visit stats, loaded by footer.js
 │   └── related-projects.js     #   <related-projects>, <project-nav>, <project-tags>
 ├── data/
 │   └── projects.js             # Single source of truth for project metadata
