@@ -1,4 +1,5 @@
 import { LOG, formatLogDate } from '../data/log.js';
+import './analytics.js';
 
 const belgradeTime = () => new Intl.DateTimeFormat('en-GB', {
   hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Belgrade',
