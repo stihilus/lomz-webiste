@@ -166,7 +166,7 @@ site-header { display: block; position: relative; z-index: 100; background: tran
 @media (prefers-reduced-motion: reduce) {
   .site-menu, .site-menu-links a, .menu-toggle span { transition: none; }
 }
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   .nav-links { gap: var(--sp-sm); }
   .nav-links > a { display: none; }
   .menu-toggle { display: inline-flex; }
