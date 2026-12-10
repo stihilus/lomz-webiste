@@ -15,7 +15,6 @@ class SiteHeader extends HTMLElement {
       { href: './generative-art.html', label: 'generative art', on: isGen },
       { href: './explorations.html', label: 'explorations', on: isExp },
       { href: './blog/', label: 'blog', on: isBlog },
-      { href: './log.html', label: 'log', on: isLog },
       { href: './about.html', label: 'about', on: isAbout },
     ];
     const cur = (l) => (l.on ? ' aria-current="page"' : '');
@@ -75,7 +74,7 @@ class SiteHeader extends HTMLElement {
       if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); }
     });
     // Leaving the narrow layout (rotating a tablet, resizing) closes the menu
-    matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+    matchMedia('(min-width: 851px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
   }
 }
 customElements.define('site-header', SiteHeader);
