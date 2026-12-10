@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Echo — Lomz</title>
+  <meta name="description" content="Echo — a made-up music festival with a website that looks like it came off a copy machine. A design case study by Lomz." />
+  <meta name="section" content="design" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Echo — Lomz" />
+  <meta property="og:description" content="Echo — a made-up music festival with a website that looks like it came off a copy machine. A design case study by Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/echo-01-hero.webp" />
+  <meta property="og:url" content="https://lomz.net/echo.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Echo — Lomz" />
+  <meta name="twitter:description" content="Echo — a made-up music festival with a website that looks like it came off a copy machine. A design case study by Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/echo-01-hero.webp" />
+</head>
+<body>
+
+  <site-header></site-header>
+
+  <main>
+    <nav class="project-nav container" aria-label="Design navigation">
+      <a class="project-nav-link" href="./design.html">&lt; Design</a>
+    </nav>
+
+    <!-- HEADER: title left, text right -->
+    <section class="project container">
+      <div class="split-head">
+        <h1 class="about-lead display-md">Echo</h1>
+        <div class="about-body body-lg">
+          <p>A festival website that looks like it came off a copy machine.</p>
+          <p>ECHO is a made-up music festival. No client, no brief, no deadline. I invented it to answer one question: can a website feel like a flyer that went through the copy machine a few too many times?</p>
+          <p>Everything on these screens is fictional, from the lineup to the ticket prices. The design decisions are real. This page walks through what they are and why they are there.</p>
+
+          <dl class="case-facts">
+            <div><dt>Type</dt><dd>Self-initiated concept</dd></div>
+            <div><dt>Scope</dt><dd>Art direction, web design, identity</dd></div>
+            <div><dt>Year</dt><dd>2024</dd></div>
+            <div><dt>Status</dt><dd>Not a real festival</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY: one image per row, cut with text blocks (label left, heading and copy right) -->
+    <section class="case-media container">
+      <img src="./assets/echo-01-hero.webp" alt="Echo wordmark on a white sheet covered in photocopier toner and dust, with the line: a conceptual music festival project" width="1600" height="870" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">01 / Idea</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">A copy of a copy</h2>
+        <p>Before festivals had websites, they had flyers. Someone made one original, then fed it through a copier until the toner ran low. Every pass lost a bit of detail and picked up a bit of noise.</p>
+        <p>An echo does the same thing to sound. It comes back rougher and quieter each time. That overlap is the whole concept: a festival called ECHO, with a site that behaves like the fifth copy of its own poster.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-02-idea.webp" alt="Fig. 1: the words &quot;A copy of a copy of a copy&quot; set five times on black, each generation fainter than the one before" width="1600" height="1000" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">02 / System</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">What a copier does to a page</h2>
+        <p>I wrote down what makes a photocopy look like a photocopy and turned each trait into a rule for the interface. Photos have no greys, only black dots. The back of the sheet shows through. Black builds up at the edges where the lid did not close. One colour gets added afterwards, like a sticker.</p>
+        <p>The noise follows the same grid as the content, so the page still reads fast.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-03-system.webp" alt="Five interface details: one-bit toner photos, mirrored show-through text, lid shadow, punch marks and the orange spot colour" width="1600" height="1140" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">03 / Logo</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Four letters, no gaps</h2>
+        <p>The wordmark is lowercase and set so tight that the letters run into each other, the way toner fills small gaps on a bad copy. There is no symbol next to it. On a flyer the name is the logo, and it has to survive being printed small, crooked and in one colour.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-04-logo.webp" alt="The echo wordmark in black on paper: lowercase, letters overlapping, no symbol" width="1600" height="1000" loading="lazy" />
+      <img src="./assets/echo-05-logo-variants.webp" alt="The wordmark reversed on black, on signal orange, and at 260, 140, 72 and 36 pixels" width="1600" height="800" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">04 / Colour</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Black, paper and one orange</h2>
+        <p>A copier only has black. Orange is the one thing added by hand: the sold-out sticker, the highlighter over a set time. It shows up where something needs attention, such as a date, a buy button or the act that is on stage.</p>
+        <p>Three greys exist, but only for the things that are barely there: text showing through from the other side and options you can no longer pick.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-06-colour.webp" alt="Colour palette: paper white, toner black, signal orange and three supporting greys" width="1600" height="900" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">05 / Type</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">One typeface does everything</h2>
+        <p>The whole site is set in Inter. Semi Bold, large and tight, for names. Medium at 16 pixels for everything you read. Bold for navigation. Italic for the one thing somebody else said.</p>
+        <p>Artist names carry the layout. Most pages are lists, and the list is the design: no cards, no thumbnails, set times sitting above each name like a note written in the margin.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-07-type.webp" alt="Type specimen for Inter: Semi Bold for names, Medium for reading, Bold for navigation, Italic for quotes" width="1600" height="765" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">06 / Texture</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">No greys allowed</h2>
+        <p>Every photo is reduced to one bit. Up close it falls apart into dots, from a distance it reads as a photograph. The same treatment produces the dust, the ink bleed and the edge shadows that sit around the screens.</p>
+        <p>The textures form a small library. They get reused, cropped and rotated from page to page, so no two screens carry the same dirt.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-08-texture.webp" alt="Four reusable textures (dust, ink bleed, overexposure, halftone) and five one-bit photographs" width="1600" height="1195" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">07 / Desktop</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Nine pages, one sheet of paper</h2>
+        <p>The desktop site has nine screens: home, schedule, three artist pages, news, stories, tickets and checkout. They share one 1440 pixel sheet with a 16 pixel margin, a single line of navigation and nothing that looks like a card.</p>
+        <p>Around the sheet sits whatever the copier left behind. Each screen gets its own crop of dust, shadow and orange, so moving between pages feels like flipping through a stack of flyers.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-09-desktop-home.webp" alt="Desktop home page: the echo logo, one line of navigation and a list of names with set times" width="1600" height="1284" loading="lazy" />
+      <img src="./assets/echo-10-desktop-schedule.webp" alt="Desktop schedule page: acts listed by stage and time, with the next page showing through mirrored" width="1600" height="1112" loading="lazy" />
+      <img src="./assets/echo-11-desktop-news.webp" alt="Desktop news page: headlines next to a one-bit photo of a guitarist and an orange block" width="1600" height="1112" loading="lazy" />
+      <img src="./assets/echo-12-desktop-stories.webp" alt="Desktop stories page: two one-bit photos, a days-left counter and a timeline with an orange marker" width="1600" height="1101" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">Artist pages</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">One photo, one block, one quote</h2>
+        <p>An artist page gets a single large photo, an orange block with the when and where, and one line somebody else said about them. The faint mirrored text near the bottom is the schedule page, showing through from the other side of the sheet.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-13-desktop-artist-quantum-leap.webp" alt="Artist page for Quantum Leap: a large one-bit photo, an orange block with date and stage, and a quote" width="1600" height="1112" loading="lazy" />
+      <img src="./assets/echo-14-desktop-artist-neon-pulse.webp" alt="Artist page for Neon Pulse: the name set large next to a one-bit photo of three performers on stage" width="1600" height="1134" loading="lazy" />
+      <img src="./assets/echo-15-desktop-artist-liam-oconnor.webp" alt="Artist page for Liam O&#x27;Connor: a one-bit portrait on black next to the name and a quote" width="1600" height="1200" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">Tickets and checkout</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">The quiet pages</h2>
+        <p>Tickets and checkout use the same type and the same grid with far less noise. Once someone is paying, the texture moves out to the edges and the form gets the space.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-16-desktop-tickets.webp" alt="Desktop tickets page: three ticket options with prices and orange buy buttons" width="1600" height="1112" loading="lazy" />
+      <img src="./assets/echo-17-desktop-checkout.webp" alt="Desktop checkout page: the selected pass on the left, a plain form on the right" width="1600" height="1101" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">08 / Tablet and phone</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Folded, not shrunk</h2>
+        <p>The site was drawn desktop first, so for this write-up I took it down to tablet and phone. On a small screen the page works like a folded flyer: one column, names still large, set times kept above the name.</p>
+        <p>The orange block turns into a strip pinned to the bottom of the phone, so the way to a ticket stays on screen. The dirt gets cropped harder, but it never sits under body text.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-18-tablet.webp" alt="Tablet layouts at 834 pixels: schedule and home" width="1600" height="1160" loading="lazy" />
+      <img src="./assets/echo-19-mobile.webp" alt="Phone layouts at 390 pixels: schedule, artist and tickets, each with an orange strip pinned to the bottom" width="1600" height="1120" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">09 / Social</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Built to be reposted badly</h2>
+        <p>Social posts follow the flyer logic: one name, one date, one photo, a lot of black. They are made to survive compression and screenshots, because a post that gets passed around is just one more copy.</p>
+        <p>Three post formats and three story formats cover the whole campaign: who plays, when, and how to get in.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-20-social-posts.webp" alt="Three Instagram posts: lineup, artist and tickets" width="1600" height="860" loading="lazy" />
+      <img src="./assets/echo-21-social-stories.webp" alt="Three Instagram stories: date, artist and tickets" width="1600" height="1060" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">10 / Poster</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Back on the wall</h2>
+        <p>The identity ends where the idea started: on paper, pasted in rows. One poster in three versions, paper, orange and black, so a wall of them never looks like a mistake.</p>
+        <p>The same sheet repeated down a street is the echo you can actually see.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-22-poster-wall.webp" alt="A wall of pasted posters in three versions: paper, orange and black" width="1600" height="1100" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">Outcome</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">What stays</h2>
+        <p>ECHO is an exercise, but the method carries over to real projects: pick one physical reference, list what makes it recognisable, and turn each trait into a rule the interface can follow.</p>
+        <p>Here the reference was a photocopier and the rules were toner, show-through, shadow and one spot colour. Swap the reference and the same steps lead to a different site.</p>
+        <dl class="case-facts">
+          <div><dt>Concept, art direction, design</dt><dd>Lomz</dd></div>
+          <div><dt>Typeface</dt><dd>Inter</dd></div>
+          <div><dt>Status</dt><dd>Fictional. No client, no festival.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/echo-23-thank-you.webp" alt="Closing sheet of toner texture with the words: Thank you" width="1600" height="588" loading="lazy" />
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+</body>
+</html>

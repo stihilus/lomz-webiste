@@ -166,7 +166,7 @@ site-header { display: block; position: relative; z-index: 100; background: tran
 @media (prefers-reduced-motion: reduce) {
   .site-menu, .site-menu-links a, .menu-toggle span { transition: none; }
 }
-@media (max-width: 720px) {
+@media (max-width: 800px) {
   .nav-links { gap: var(--sp-sm); }
   .nav-links > a { display: none; }
   .menu-toggle { display: inline-flex; }
@@ -508,6 +508,44 @@ site-footer { display: block; }
 .media-grid--natural { align-items: start; }
 .media-grid--natural .media-item { aspect-ratio: auto; }
 .media-grid--natural .media-item img, .media-grid--natural .media-item video { height: auto; }
+
+/* ==========================================================================
+   CASE STUDY (design section): one image per row, cut with text blocks
+   ========================================================================== */
+.project-grid--case { grid-template-columns: repeat(2, 1fr); }
+.project-grid--case .project-thumb { aspect-ratio: 16 / 10; }
+
+.case-facts { margin-top: var(--sp-xl); display: flex; flex-wrap: wrap; gap: var(--sp-lg) var(--sp-xl); }
+.case-facts > div { display: flex; flex-direction: column; gap: var(--sp-xs); }
+.case-facts dt { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.02em; color: var(--ink-60); }
+.case-facts dd { margin: 0; font-size: 16px; line-height: 1.4em; letter-spacing: -0.01em; font-weight: 500; }
+
+.case-media { display: grid; gap: 12px; }
+.case-media img { width: 100%; height: auto; display: block; background: var(--ink-08); }
+
+/* Text block between images: small label left, heading and copy right.
+   Same two columns as .split-head, so the copy lines up with the intro. */
+.case-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-lg) var(--sp-2xl);
+  align-items: start;
+  padding-block: clamp(var(--sp-2xl), 10vw, 140px);
+}
+.case-copy { max-width: var(--measure); }
+.case-heading {
+  font-size: clamp(32px, 4.4vw, 56px); font-weight: 500;
+  line-height: 1; letter-spacing: -0.03em;
+  margin: 0 0 var(--sp-xl);
+}
+.case-copy p + p { margin-top: var(--sp-md); }
+@media (max-width: 768px) {
+  .case-text { grid-template-columns: 1fr; }
+  .case-heading { margin-bottom: var(--sp-lg); }
+}
+@media (max-width: 640px) {
+  .project-grid--case { grid-template-columns: 1fr; }
+}
 
 /* ==========================================================================
    PROJECT NAV (top of project detail pages — Prev · All work · Next)
