@@ -6,9 +6,12 @@ class SiteHeader extends HTMLElement {
     const isBlog = /\/blog(\/|$)/.test(location.pathname);
     const isLog = /\/log(\.html)?$/.test(location.pathname);
     const isGen = /\/(generative-art(\.html)?|fxhash\/.*)$/.test(location.pathname);
-    const isExp = /\/explorations(\.html)?$/.test(location.pathname) || document.querySelector('meta[name="section"]')?.content === 'explorations';
+    const section = document.querySelector('meta[name="section"]')?.content;
+    const isExp = /\/explorations(\.html)?$/.test(location.pathname) || section === 'explorations';
+    const isDesign = /\/design(\.html)?$/.test(location.pathname) || section === 'design';
     const links = [
-      { href: './', label: 'work', on: !isAbout && !isBlog && !isLog && !isGen && !isExp },
+      { href: './', label: 'work', on: !isAbout && !isBlog && !isLog && !isGen && !isExp && !isDesign },
+      { href: './design.html', label: 'design', on: isDesign },
       { href: './generative-art.html', label: 'generative art', on: isGen },
       { href: './explorations.html', label: 'explorations', on: isExp },
       { href: './blog/', label: 'blog', on: isBlog },
@@ -72,7 +75,7 @@ class SiteHeader extends HTMLElement {
       if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); }
     });
     // Leaving the narrow layout (rotating a tablet, resizing) closes the menu
-    matchMedia('(min-width: 721px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+    matchMedia('(min-width: 801px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
   }
 }
 customElements.define('site-header', SiteHeader);

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design — Lomz</title>
+  <meta name="description" content="Design — product and web design case studies: the idea, the rules that came out of it and the screens. By Lomz." />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Design — Lomz" />
+  <meta property="og:description" content="Design — product and web design case studies: the idea, the rules that came out of it and the screens. By Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/echo-01-hero.webp" />
+  <meta property="og:url" content="https://lomz.net/design.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Design — Lomz" />
+  <meta name="twitter:description" content="Design — product and web design case studies: the idea, the rules that came out of it and the screens. By Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/echo-01-hero.webp" />
+</head>
+<body>
+
+  <!-- Dither filter — applied to the artwork thumbnails until hover -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="dither" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="1.5" numOctaves="1" seed="3" stitchTiles="stitch" result="rawNoise"/>
+      <feColorMatrix in="rawNoise" type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 0 1" result="noise"/>
+      <feColorMatrix in="SourceGraphic" type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0" result="gray"/>
+      <feComposite in="gray" in2="noise" operator="arithmetic" k1="0" k2="1" k3="1" k4="-.5"/>
+      <feComponentTransfer>
+        <feFuncR type="discrete" tableValues="0 1"/>
+        <feFuncG type="discrete" tableValues="0 1"/>
+        <feFuncB type="discrete" tableValues="0 1"/>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
+  <site-header></site-header>
+
+  <main>
+    <section class="about container archive-intro">
+      <div class="split-head">
+        <h1 class="about-lead display-md">Design</h1>
+        <div class="about-body body-lg">
+          <p>Product and web design, shown as case studies: the idea, the rules that came out of it and the screens.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="project-grid project-grid--case" id="design-grid"></div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+
+  <!-- Render the list from the shared data, then reveal cards on scroll -->
+  <script type="module">
+    import { DESIGN } from './data/design.js';
+
+    document.getElementById('design-grid').innerHTML = DESIGN.map((d) => `
+      <a class="project-card" href="./${d.slug}.html">
+        <div class="project-thumb">
+          <img class="thumb-img" src="./${d.cover}" alt="${d.name}" loading="lazy" />
+        </div>
+        <div class="project-meta">
+          <span class="project-title">${d.name}</span>
+          <span class="project-desc body-sm">${d.desc}</span>
+          <span class="project-cat caption">${d.year}.</span>
+        </div>
+      </a>`).join('');
+
+    const cards = document.querySelectorAll('.project-card');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.filter((e) => e.isIntersecting).forEach((entry, i) => {
+          entry.target.style.transitionDelay = (i * 60) + 'ms';
+          entry.target.classList.add('is-revealed');
+          io.unobserve(entry.target);
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      cards.forEach((card) => io.observe(card));
+    } else {
+      cards.forEach((c) => c.classList.add('is-revealed'));
+    }
+  </script>
+</body>
+</html>

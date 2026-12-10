@@ -26,6 +26,7 @@ class SiteFooter extends HTMLElement {
                 <td class="footer-cell-nav">
                   <ul>
                     <li><a href="./">Work</a></li>
+                    <li><a href="./design.html">Design</a></li>
                     <li><a href="./generative-art.html">Generative art</a></li>
                     <li><a href="./explorations.html">Explorations</a></li>
                     <li><a href="./blog/">Blog</a></li>
