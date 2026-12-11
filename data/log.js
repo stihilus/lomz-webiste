@@ -3,6 +3,7 @@
 // date is YYYY-MM-DD, or YYYY-MM when only the month matters. href is optional.
 
 export const LOG = [
+  { date: '2026-12-11', text: 'Added zine.maker to Design, a 2019 concept for making, reading and printing zines.', href: './zine-maker.html' },
   { date: '2026-12-10', text: 'Added Boom Festival to Design, a 2019 festival identity built from one red dot.', href: './boom-festival.html' },
   { date: '2026-12-10', text: 'Added ResonanceDaily to Design, a music magazine pasted together by hand.', href: './resonance-daily.html' },
   { date: '2026-12-10', text: 'Added Design, a section for product and web design case studies, starting with Echo.', href: './design.html' },

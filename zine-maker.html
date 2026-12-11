@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>zine.maker — Lomz</title>
+  <meta name="description" content="zine.maker — a 2019 concept for a small publishing platform: make a zine in the browser, read one online, have it printed. A design case study by Lomz." />
+  <meta name="section" content="design" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="zine.maker — Lomz" />
+  <meta property="og:description" content="zine.maker — a 2019 concept for a small publishing platform: make a zine in the browser, read one online, have it printed. A design case study by Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/zine-maker-04-logo.webp" />
+  <meta property="og:url" content="https://lomz.net/zine-maker.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="zine.maker — Lomz" />
+  <meta name="twitter:description" content="zine.maker — a 2019 concept for a small publishing platform: make a zine in the browser, read one online, have it printed. A design case study by Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/zine-maker-04-logo.webp" />
+</head>
+<body>
+
+  <site-header></site-header>
+
+  <main>
+    <nav class="project-nav container" aria-label="Design navigation">
+      <a class="project-nav-link" href="./design.html">&lt; Design</a>
+    </nav>
+
+    <!-- HEADER: title left, text right -->
+    <section class="project container">
+      <div class="split-head">
+        <h1 class="about-lead display-md">zine.maker</h1>
+        <div class="about-body body-lg">
+          <p>A place to make a zine, read one, and have it printed.</p>
+          <p>zine.maker is a concept for a small publishing platform. You lay out a zine in the browser, publish it, and anyone can read it online or order a printed copy by post.</p>
+          <p>I designed the product from the first screen to the order form: the homepage, the reader, the editor, the creator profile and the checkout. For this write-up I added a few missing pages, tablet and phone layouts, and social formats.</p>
+
+          <dl class="case-facts">
+            <div><dt>Type</dt><dd>Design concept</dd></div>
+            <div><dt>Scope</dt><dd>Product design, web, identity</dd></div>
+            <div><dt>Year</dt><dd>2019</dd></div>
+            <div><dt>Status</dt><dd>Not built</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY: one image per row, cut with text blocks (label left, heading and copy right) -->
+    <section class="case-media container">
+      <img src="./assets/zine-maker-01-hero.webp" alt="Dark scratched texture with the zine.maker name, a hairline curve ending in an arrow, two white dots and the label design concept" width="1600" height="556" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">01 / Idea</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">One sheet, folded</h2>
+        <p>A zine is the cheapest book there is: one sheet of paper, folded and cut once, gives you eight pages. The whole product is built around that sheet. The editor works in spreads, the reader turns them, and the order form prints them at A6.</p>
+        <p>Because the format is fixed, everything else can stay simple. There is one template, one paper stock and one price.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-02-template.webp" alt="Zine template: fifteen line drawings showing one sheet of paper folded, cut once and folded into a small booklet" width="1600" height="1672" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">02 / System</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">A quiet frame for loud covers</h2>
+        <p>Zine covers are loud by nature, so the interface around them is almost silent: a light grey page, thin Helvetica, hairlines and black dots. Colour only arrives in wide bands that tell you which part of the product you are in.</p>
+        <p>Six small devices do the work. A bar of hairlines sits at the top like the edge of a paper stack. Dots mark actions. Curved arrows lead from a cover to its next step. Lists of titles carry the page. Big numbers count what is online. New covers are numbered.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-03-system.webp" alt="Six interface devices: the page stack bar, dots, arrows, lists of titles, counters and numbered covers" width="1600" height="1130" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">03 / Logo</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">A name that reads like an address</h2>
+        <p>The logo is the name set in lowercase Helvetica with a full stop in the middle. It reads like a file name or a web address, which is what the product is: a place you go to make one thing.</p>
+        <p>There is no symbol. The wordmark sits top left on every screen, black on the light pages and white in the reader.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-04-logo.webp" alt="The zine.maker wordmark in black on light grey, and smaller on dark grey, rose and green" width="1600" height="900" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">04 / Colour</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Bands that tell you where you are</h2>
+        <p>The page is a light grey, #EAEBEB. Each part of the product gets one wide band of colour: rose, #C19D9D, for browsing, green, #778F83, for a single zine, a warm paper tone, #E5E2DA, for making one, and olive for the order form.</p>
+        <p>The reader goes dark, #323232, so the spread is the brightest thing on screen.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-05-colour.webp" alt="Colour palette: dark grey 323232, light grey EAEBEB, warm paper E5E2DA, rose C19D9D and green 778F83" width="1600" height="517" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">05 / Type</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Three weights of one typeface</h2>
+        <p>Everything is Helvetica Neue. Thin is for invitations: create zine, see all, next. Light is for navigation. Medium is for titles and numbers. Labels pair Medium with Light at 12 pixels, name first, value second.</p>
+        <p>Large type is set tight, with the line height well under the font size, so stacked titles lock into a block the way they would on a cover.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-06-type.webp" alt="Type specimen for Helvetica Neue in Thin, Light and Medium, with what each weight is used for" width="1600" height="980" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">06 / Website</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">A front page that counts</h2>
+        <p>The homepage opens with the newest zine, cover first, and two numbers: how many zines are online and how many people made them. Below, on rose, the catalogue is a plain list of titles filtered by category. Covers only appear for the zine under the cursor.</p>
+        <p>Underneath sits the grid at 1440 pixels, with wide outer columns that leave room for the dots and counters on the right edge.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-07-web-homepage.webp" alt="Homepage: the newest zine cover, the counters 165 zines and 76 creators, a create zine link, the catalogue list on rose and the 1440 pixel grid underneath" width="1600" height="1563" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">Reading</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Two ways to look inside</h2>
+        <p>A zine page shows the current spread next to its title, author and page count, with more zines by the same person on a green band below. Full view removes everything else: dark background, the spread, a page number and a way out.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-08-web-zine-view.webp" alt="Single zine view with a spread, title, author and more covers on a green band, and the dark full view of the same spread" width="1600" height="1795" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">Creators and orders</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">A profile and a short form</h2>
+        <p>Every creator gets a profile: a banner, a short text, follower counts and all their covers in a grid. Ordering a printed copy is one screen. The format is fixed at A6 on standard stock, so the form only asks where to send it.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-09-web-creator-profile.webp" alt="Creator profile: banner, short text, follower counts and seven zine covers in a grid" width="1600" height="1660" loading="lazy" />
+      <img src="./assets/zine-maker-10-web-order.webp" alt="Order page: the zine cover, its description, a short shipping form and an olive band with add to order and the price" width="1600" height="1450" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">07 / Editor</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Make it in four steps</h2>
+        <p>The editor is a spread with four tools on the left: select, move, text and shape. You build a page in layers, background, image, torn paper, type, and the step counter at the bottom shows how far along you are. Publishing asks for a name and nothing else.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-11-editor.webp" alt="The editor with a spread and four tools, four numbered steps of building a cover in layers, and the publish zine form" width="1600" height="2506" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">08 / More pages</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Filling the gaps</h2>
+        <p>Two screens were missing from the original set, so I drew them for this write-up. All zines is the full catalogue behind the see all link: the same list of titles, numbered, with page counts and a cover that follows the cursor.</p>
+        <p>Published is the last step of the editor. It confirms the zine is online, gives you the link, and offers the one thing you are likely to want next, a printed copy.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-12-web-more-pages.webp" alt="Two added screens: all zines, a numbered list of titles with page counts on rose, and the your zine is online confirmation" width="1600" height="2200" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">09 / Tablet and phone</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Same list, fewer columns</h2>
+        <p>The original concept was desktop only. For this write-up I took the main screens down to tablet and phone. The catalogue list survives untouched because it was already one column. Covers shrink, counters move beside them, and the colour bands stay full width so you still know where you are.</p>
+        <p>On the phone the order form becomes a single column with the price pinned to the bottom band.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-13-tablet.webp" alt="Tablet layouts: the homepage and the dark reader" width="1600" height="1180" loading="lazy" />
+      <img src="./assets/zine-maker-14-phone.webp" alt="Phone layouts: homepage, single zine and the order form" width="1600" height="1080" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">10 / Social</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">Covers do the talking</h2>
+        <p>Social posts borrow the three colour bands: grey for a new zine, rose for the catalogue, green for making one. Each has one big line of type and one dot, and the cover or the list does the rest.</p>
+        <p>Stories follow the reader, the order form and the folding template, so the three things you can do on the platform each get a format of their own.</p>
+      </div>
+    </section>
+
+    <section class="case-media container">
+      <img src="./assets/zine-maker-15-social-posts.webp" alt="Three social posts: a new zine on grey, the catalogue list on rose and create zine on green" width="1600" height="860" loading="lazy" />
+      <img src="./assets/zine-maker-16-social-stories.webp" alt="Three stories: read online on dark grey, order on olive and the folding template on warm paper" width="1600" height="1060" loading="lazy" />
+    </section>
+
+    <section class="case-text container">
+      <p class="caption">Outcome</p>
+      <div class="case-copy body-lg">
+        <h2 class="case-heading">What stays</h2>
+        <p>zine.maker is a product concept more than a visual one, and that is why I still like it. The interface gets out of the way so that other people's work can be the loud part.</p>
+        <p>If I picked it up again I would start with the editor on a phone, because that is where most zines would be made now.</p>
+        <dl class="case-facts">
+          <div><dt>Concept, product and visual design</dt><dd>Lomz</dd></div>
+          <div><dt>Typeface</dt><dd>Helvetica Neue</dd></div>
+          <div><dt>Status</dt><dd>Design concept, not built</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+</body>
+</html>
