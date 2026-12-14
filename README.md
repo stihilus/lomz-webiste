@@ -9,7 +9,7 @@ Live at [lomz.net](https://lomz.net).
 
 ```
 .
-├── index.html                  # Homepage (intro, slider, project grid + index view)
+├── index.html                  # Homepage (intro, three featured works, project archive: grid + index view)
 ├── about.html                  # About page (bio, contact, exhibitions, education, work)
 ├── <project>.html × 26         # Individual project detail pages
 ├── design.md                   # Design system spec (Google DESIGN.md format)

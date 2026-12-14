@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lomz — Art × Technology</title>
-  <meta name="description" content="Vukasin aka Lomz — leading design and product at Wisp, exploring the intersection of art and technology. Product design, generative art, NFTs and multimedia." />
+  <meta name="description" content="Vukašin, aka Lomz. I make things you can play with: a subway map that makes music, a tool for printing zines, and games you can get lost in." />
   <script>
     (function () {
       var t = null;
@@ -19,14 +19,14 @@
   <link rel="stylesheet" href="./css/style.css" />
   <!-- Open Graph / Twitter -->
   <meta property="og:title" content="Lomz — Art × Technology" />
-  <meta property="og:description" content="Vukasin aka Lomz — leading design and product at Wisp, exploring the intersection of art and technology. Product design, generative art, NFTs and multimedia." />
+  <meta property="og:description" content="Vukašin, aka Lomz. I make things you can play with: a subway map that makes music, a tool for printing zines, and games you can get lost in." />
   <meta property="og:image" content="https://lomz.net/assets/home-screen-slider-01.jpg" />
   <meta property="og:url" content="https://lomz.net/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lomz — Art × Technology" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lomz — Art × Technology" />
-  <meta name="twitter:description" content="Vukasin aka Lomz — leading design and product at Wisp, exploring the intersection of art and technology. Product design, generative art, NFTs and multimedia." />
+  <meta name="twitter:description" content="Vukašin, aka Lomz. I make things you can play with: a subway map that makes music, a tool for printing zines, and games you can get lost in." />
   <meta name="twitter:image" content="https://lomz.net/assets/home-screen-slider-01.jpg" />
   <!-- Structured data: Person -->
   <script type="application/ld+json">
@@ -105,34 +105,68 @@
         </div>
       </div>
 
-      <!-- Title left / body right -->
+      <!-- Lead left / pointer to About right -->
       <div class="split-head">
-        <p class="intro-lead">I'm Vukasin aka Lomz — leading design and product at Wisp, and exploring the intersection of art and technology.</p>
+        <p class="intro-lead">I'm Vukašin, aka Lomz.</p>
         <div class="intro-body body-lg">
-          <p>With a background in creative photography and years of experience in product design, NFTs, and multimedia art, I like to blur the lines between visual storytelling and digital innovation. From building crypto wallets and NFT platforms to crafting generative art on fx(hash), my work spans across design systems, experimental code, and sound.</p>
-          <p>I'm currently leading design and product at Wisp. Before that, I designed at Peer and helped shape products at DeFi Saver and XDEFI Wallet.</p>
+          <p>I make things you can play with: a subway map that makes music, a tool for printing zines, and games you can get lost in.</p>
+          <p>How photography, design and sound ended up on the same desk is a longer story. It is on the <a href="./about.html">About page</a>.</p>
         </div>
       </div>
     </section>
 
-    <!-- FEATURED SLIDER (full-width, populated from /data/projects.js) -->
-    <section class="slider" aria-label="Featured work" aria-roledescription="carousel">
-      <div class="slider-viewport">
-        <div class="slider-track"></div>
-        <button class="slider-btn slider-prev" type="button" aria-label="Previous slide">←</button>
-        <button class="slider-btn slider-next" type="button" aria-label="Next slide">→</button>
+    <!-- FEATURED: three works to start with. Metro Map leads, with a direct "Try it". -->
+    <section class="container featured" aria-label="Start here">
+      <div class="section-head">
+        <h2>Start here :</h2>
+        <span class="caption">3 of 29</span>
       </div>
-      <div class="container slider-caption">
-        <span class="slider-name"></span>
-        <div class="slider-dots" role="tablist" aria-label="Choose slide"></div>
-        <span class="slider-meta caption"></span>
+
+      <article class="feature">
+        <a class="feature-media" href="./metro-map/app/" target="_blank" rel="noopener" aria-label="Open Metro Map and try it">
+          <img src="./assets/metro-map-02.jpg" alt="Metro Map: a subway map poster with stations, lines and a panel of sound controls" />
+        </a>
+        <div class="feature-body">
+          <span class="caption">Playable tool</span>
+          <h3 class="feature-title">Metro Map</h3>
+          <p class="body-lg">A subway map you can play. Every station is a sound, trains ride the lines, and chance picks the route.</p>
+          <div class="feature-actions">
+            <a class="feature-try" href="./metro-map/app/" target="_blank" rel="noopener">Try it ↗</a>
+            <a href="./metro-map.html">About the project</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid project-grid--case feature-pair">
+        <a class="project-card" href="./zinemaker.html">
+          <div class="project-thumb">
+            <img class="thumb-img" src="./assets/zineMaker-01.jpg" alt="zineMaker cover" loading="lazy" />
+            <span class="thumb-cta">View project ↗</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-title">zineMaker</span>
+            <p class="project-desc body-sm">A tool that turns your layout into a PDF ready to fold: print, fold, staple, and the pages land in the right order.</p>
+            <span class="project-cat caption">Playable tool</span>
+          </div>
+        </a>
+        <a class="project-card" href="./presscyclage.html">
+          <div class="project-thumb">
+            <img class="thumb-img" src="./assets/Presscyclage-01.jpg" alt="Presscyclage cover" loading="lazy" />
+            <span class="thumb-cta">View project ↗</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-title">Presscyclage</span>
+            <p class="project-desc body-sm">A machine that turns printed paper into sound. You feed it scraps of newspaper, it plays them.</p>
+            <span class="project-cat caption">Installation</span>
+          </div>
+        </a>
       </div>
     </section>
 
     <!-- WORK -->
     <section class="container" id="work">
       <div class="section-head">
-        <h2>The latest explorations :</h2>
+        <h2>The archive :</h2>
         <span class="caption" data-project-count></span>
       </div>
 
@@ -176,7 +210,7 @@
   <script type="module">
     import { PROJECTS, metaOf } from './data/projects.js';
 
-    const grid = document.querySelector('.project-grid');
+    const grid = document.querySelector('.project-grid[data-view-panel="grid"]');
     const idx  = document.querySelector('.project-index');
     const count = document.querySelector('[data-project-count]');
 
@@ -211,56 +245,10 @@
     if (count) count.textContent = `${PROJECTS.length} projects`;
   </script>
 
-  <!-- Featured slider — picks 5 random projects from the shared catalog -->
-  <script type="module">
-    import { PROJECTS, shuffle, metaOf } from './data/projects.js';
-
-    const slider = document.querySelector('.slider');
-    if (slider) {
-      const track = slider.querySelector('.slider-track');
-      const dotsContainer = slider.querySelector('.slider-dots');
-      const nameEl = slider.querySelector('.slider-name');
-      const metaEl = slider.querySelector('.slider-meta');
-
-      // Pick 5 random projects
-      const picks = shuffle(PROJECTS).slice(0, 5);
-
-      // Build slides + dots
-      track.innerHTML = picks.map((p, i) => `
-        <a class="slide" href="${p.slug}.html" data-name="${p.name}" data-meta="${metaOf(p)}" aria-label="Open ${p.name} project">
-          <img src="${p.cover}" alt="${p.name} cover" loading="${i === 0 ? 'eager' : 'lazy'}" />
-        </a>
-      `).join('');
-      dotsContainer.innerHTML = picks.map((_, i) => `
-        <button class="slider-dot${i === 0 ? ' active' : ''}" type="button" aria-label="Slide ${i + 1}"></button>
-      `).join('');
-
-      const slides = [...slider.querySelectorAll('.slide')];
-      const dots = [...slider.querySelectorAll('.slider-dot')];
-      let i = 0, timer;
-      function go(n) {
-        i = (n + slides.length) % slides.length;
-        track.style.transform = `translateX(-${i * 100}%)`;
-        nameEl.textContent = slides[i].dataset.name;
-        metaEl.textContent = slides[i].dataset.meta;
-        dots.forEach((d, di) => d.classList.toggle('active', di === i));
-      }
-      function start() { timer = setInterval(() => go(i + 1), 5000); }
-      function stop() { clearInterval(timer); }
-      slider.querySelector('.slider-prev').addEventListener('click', () => { go(i - 1); stop(); start(); });
-      slider.querySelector('.slider-next').addEventListener('click', () => { go(i + 1); stop(); start(); });
-      dots.forEach((d, di) => d.addEventListener('click', () => { go(di); stop(); start(); }));
-      slider.addEventListener('mouseenter', stop);
-      slider.addEventListener('mouseleave', start);
-      go(0);
-      start();
-    }
-  </script>
-
   <!-- Project filtering, view switch, reveal animation, index hover preview -->
   <script type="module">
     const filters = document.querySelectorAll('.filter');
-    const cards = document.querySelectorAll('.project-card, .index-row');
+    const cards = document.querySelectorAll('[data-view-panel] .project-card, .index-row');
     const viewBtns = document.querySelectorAll('.view-btn');
     const panels = {
       grid: document.querySelector('[data-view-panel="grid"]'),
