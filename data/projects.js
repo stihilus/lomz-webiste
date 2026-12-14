@@ -1,14 +1,14 @@
 // Single source of truth for project metadata.
 // Consumed by:
-//   - homepage slider, project grid, and index view (index.html)
+//   - homepage project grid and index view (index.html)
 //   - <related-projects>, <project-tags>, <project-nav> on detail pages (components/related-projects.js)
 // To add a project: append an entry here and create the detail page. No HTML edits needed,
 // except adding the new page's URL to /sitemap.xml.
 
 export const PROJECTS = [
-  { slug: 'block-states',                    name: 'Block States',                    category: 'game',            cat: 'Game',          year: 2025, cover: 'assets/block-states-01.jpg',                    desc: 'A puzzle game about stacking and clearing blocks across shifting states.',                                          tags: ['Godot', 'Blender', 'Game', '3D'] },
+  { slug: 'block-states',                    name: 'Block States',                    category: 'game',            cat: 'Game',          year: 2025, cover: 'assets/block-states-01.jpg',                    desc: 'You are a delivery guy racing the clock to get packages from A to B. Best times are saved per track. Browser demo.',  tags: ['Godot', 'Blender', 'Game', '3D'] },
   { slug: 'metro-map',                       name: 'Metro Map',                       category: 'tool',            cat: 'Tool',          year: 2026, cover: 'assets/metro-map-01.jpg',                       desc: 'Draws a subway map and plays it. Every station is a sound, trains ride the lines and chance picks the route.',              tags: ['Web', 'Music', 'Generative', 'Interactive', 'Poster'] },
-  { slug: 'zinemaker',                       name: 'zineMaker',                       category: 'tool',            cat: 'Tool',          year: 2026, cover: 'assets/zineMaker-01.jpg',                       desc: 'Lay out a zine and get a print-ready PDF where the pages fall in the right order once you fold and staple.',        tags: ['Web', 'Print', 'PDF', 'Zine'] },
+  { slug: 'zinemaker',                       name: 'zineMaker',                       category: 'tool',            cat: 'Tool', label: 'Playable tool', year: 2026, cover: 'assets/zineMaker-01.jpg',                       desc: 'Lay out a zine and get a print-ready PDF where the pages fall in the right order once you fold and staple.',        tags: ['Web', 'Print', 'PDF', 'Zine'] },
   { slug: 'autocutter',                      name: 'Autocutter',                      category: 'tool',            cat: 'Tool',          year: 2026, cover: 'assets/autocutter-01.jpg',                      desc: 'A web tool that cuts an image into irregular pieces and arranges them into a printable spiral.',                    tags: ['Web', 'Image', 'Print', 'Generative', 'Open Source'] },
   { slug: 'scanner-simulator',               name: 'Scanner Simulator',               category: 'tool',            cat: 'Tool',          year: 2026, cover: 'assets/scanner-simulator-03.jpg',               desc: 'An artistic scanner — load an image, drag and rotate it under the scan head, capture the smearing.',                tags: ['Web', 'Image', 'Interactive', 'Glitch', 'Open Source'] },
   { slug: 'crosswords',                      name: 'Crosswords',                      category: 'tool',            cat: 'Tool',          year: 2026, cover: 'assets/crosswords-01.jpg',                      desc: 'An interactive musical grid where objects interact with bullets to create rhythmic patterns and melodies.',         tags: ['p5.js', 'Music', 'Interactive', 'Web'] },
@@ -37,7 +37,9 @@ export const PROJECTS = [
   { slug: 'brutal-postcards',                name: 'Brutal Postcards',                category: 'generative',      cat: 'Generative Art', year: 2025, cover: 'assets/Brutal-Postcards-09.jpg',                desc: 'A generative series of brutalist architecture postcards on fx(hash), with the $lomz art token on Base.',            tags: ['fx(hash)', 'Generative', 'NFT', 'Open-form', 'Base', 'Brutalism'] },
 ];
 
-export const metaOf = (p) => `${p.cat} · ${p.year}`;
+// Card caption. `label` is optional and overrides `cat` on cards (e.g. zineMaker is a
+// 'Playable tool', to tell it apart from the zine.maker design concept on /design.html).
+export const metaOf = (p) => `${p.label || p.cat} · ${p.year}`;
 
 export function shuffle(arr) {
   const a = arr.slice();
