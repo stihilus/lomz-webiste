@@ -294,23 +294,11 @@ site-footer { display: block; }
   font-size: clamp(32px, 4.5vw, 48px); font-weight: 500;
   line-height: 1.05em; letter-spacing: -0.03em;
 }
+.feature-try { font-size: 18px; font-weight: 500; }
 .feature-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-md) var(--sp-lg); margin-top: var(--sp-sm); }
 @media (max-width: 768px) {
   .feature { grid-template-columns: 1fr; gap: var(--sp-lg); }
 }
-
-/* Button: the one filled control, for "do the thing now" links */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center;
-  padding: 14px 28px;
-  background: var(--accent); color: var(--on-accent);
-  border: 1px solid var(--accent); border-radius: 0;
-  font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1;
-  text-decoration: none;
-  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
-}
-.btn:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); text-decoration: none; }
-.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* ==========================================================================
    SECTION LABEL  ("Start here :", "The archive :")
@@ -482,8 +470,6 @@ site-footer { display: block; }
    ========================================================================== */
 .project { padding-top: clamp(var(--sp-2xl), 8vw, var(--sp-3xl)); padding-bottom: var(--sp-2xl); }
 
-.about-body .project-play { margin-top: var(--sp-xl); }
-.project-play + .project-links { margin-top: var(--sp-lg); }
 .project-links { margin-top: var(--sp-xl); display: flex; flex-direction: column; gap: var(--sp-sm); }
 .project-links-list { display: flex; flex-direction: column; gap: var(--sp-xs); }
 .project-links a { width: fit-content; color: var(--accent); }
