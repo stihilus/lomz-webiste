@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendar 2027 / lomz</title>
+  <meta name="description" content="Pick a month of 2027 and save it as a print. Pixelated 3D scenes, riso look.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="page" width="1748" height="2480" aria-label="Calendar page"></canvas>
+  </main>
+
+  <nav class="bar" aria-label="Calendar controls">
+    <button id="prev" type="button" aria-label="Previous month" title="Previous month (left arrow)">&larr;</button>
+    <span id="month" class="month" aria-live="polite">january</span>
+    <button id="next" type="button" aria-label="Next month" title="Next month (right arrow)">&rarr;</button>
+    <span class="gap" aria-hidden="true"></span>
+    <button id="regen" type="button" title="New artwork (R)">regenerate</button>
+    <button id="save" type="button" title="Save A5 PNG, 300 dpi (S)">save png</button>
+  </nav>
+
+  <script src="script.js"></script>
+  <script data-goatcounter="https://lomz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

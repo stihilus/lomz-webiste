@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendar 2027 — Lomz</title>
+  <meta name="description" content="Calendar 2027 — twelve months of pixel art with a riso look. Pick a month, save it and print it. By Lomz." />
+  <meta name="section" content="explorations" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Calendar 2027 — Lomz" />
+  <meta property="og:description" content="Calendar 2027 — twelve months of pixel art with a riso look. Pick a month, save it and print it. By Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/calendar-2027-03.webp" />
+  <meta property="og:url" content="https://lomz.net/calendar-2027.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Calendar 2027 — Lomz" />
+  <meta name="twitter:description" content="Calendar 2027 — twelve months of pixel art with a riso look. Pick a month, save it and print it. By Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/calendar-2027-03.webp" />
+</head>
+<body>
+
+  <site-header></site-header>
+
+  <main>
+    <nav class="project-nav container" aria-label="Explorations navigation">
+      <a class="project-nav-link" href="./explorations.html">&lt; Explorations</a>
+    </nav>
+
+    <section class="project container">
+      <div class="split-head">
+        <h1 class="about-lead display-md">Calendar 2027</h1>
+        <div class="about-body body-lg">
+          <p class="caption">21.12.2026.</p>
+          <p>New year, new calendar. Pick a month, change the picture until you like it, then save it and print it.</p>
+
+          <div class="project-links">
+            <span class="meta-label">Project links</span>
+            <div class="project-links-list">
+              <a href="./explorations/calendar-2027/" target="_blank" rel="noopener">Make your own ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA: one image per row, natural proportions -->
+    <section class="case-media container">
+      <img src="./assets/calendar-2027-01.webp" alt="Calendar pages for 2027 laid out in a tilted grid: pixel art of snowmen, tulips, fruit, sailing boats and mushrooms above bold month grids" width="2400" height="3000" />
+      <img src="./assets/calendar-2027-02.webp" alt="All twelve months of the 2027 calendar side by side, from a snowman in January to a Christmas tree in December" width="2236" height="2344" loading="lazy" />
+      <img src="./assets/calendar-2027-03.webp" alt="Eight printed calendar pages scattered on a grey surface, overlapping each other" width="2400" height="1600" loading="lazy" />
+      <img src="./assets/calendar-2027-04.webp" alt="Two rows of printed calendar pages lined up on a table, seen at an angle" width="2400" height="1350" loading="lazy" />
+      <img src="./assets/calendar-2027-05.webp" alt="Close-up of the June page: riso grain on two pixel cherries over a checkered background, with the month grid below" width="1748" height="1166" loading="lazy" />
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+</body>
+</html>
