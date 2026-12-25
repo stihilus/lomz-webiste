@@ -488,6 +488,8 @@ site-footer { display: block; }
 .media-grid--natural { align-items: start; }
 .media-grid--natural .media-item { aspect-ratio: auto; }
 .media-grid--natural .media-item img, .media-grid--natural .media-item video { height: auto; }
+/* Several grids stacked in one section (e.g. Alea) keep the same gap between them */
+.media-grid + .media-grid { margin-top: 12px; }
 
 /* ==========================================================================
    CASE STUDY (design section): one image per row, cut with text blocks
