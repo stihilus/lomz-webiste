@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alea — Lomz</title>
+  <meta name="description" content="Alea makes generative posters with dice. Stack steps, roll, print. It also reads printed cards laid on a table through a camera. By Lomz." />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Alea — Lomz" />
+  <meta property="og:description" content="Alea makes generative posters with dice. Stack steps, roll, print. It also reads printed cards laid on a table through a camera. By Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/alea-05.webp" />
+  <meta property="og:url" content="https://lomz.net/alea.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alea — Lomz" />
+  <meta name="twitter:description" content="Alea makes generative posters with dice. Stack steps, roll, print. It also reads printed cards laid on a table through a camera. By Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/alea-05.webp" />
+
+</head>
+<body>
+
+  <site-header></site-header>
+
+  <main>
+    <project-nav></project-nav>
+    <!-- HEADER: title left · body right -->
+    <section class="project container">
+      <div class="split-head">
+        <h1 class="about-lead display-md">Alea</h1>
+        <div class="about-body body-lg">
+          <p>Alea is a tool for making generative posters with dice. You stack steps from top to bottom: a grid, a shape, a color, a turn. Put a number on a step and it does the same thing every time. Put a die on it and every roll prints a new poster.</p>
+          <p>It also works away from the screen. Print the cards, lay them on a table from top to bottom and point a camera at them from above. Alea reads the cards and draws the poster while you move them around. Small paper slips set the values: a number, a die or a direction. No camera at hand? A photo of the table works too.</p>
+          <p>A saved poster is a PNG that carries its own program, so you can open it later and keep going.</p>
+
+          <div class="project-links">
+            <span class="meta-label">Project links</span>
+            <div class="project-links-list">
+              <a href="./alea/app/" target="_blank" rel="noopener">Try Alea ↗</a>
+              <a href="./alea/alea-cards.pdf" target="_blank" rel="noopener">Cards to print (PDF) ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA: each item at its own proportions; one per row, with two pairs side by side -->
+    <section class="project-media container">
+      <div class="media-grid media-grid--wide media-grid--natural">
+        <figure class="media-item"><video src="./assets/alea-video-01.mp4" poster="./assets/alea-video-01-poster.webp" width="1600" height="1000" autoplay loop muted playsinline controls preload="metadata" aria-label="Alea walkthrough: the Quarters example built step by step and rolled, then a poster made from printed cards in camera mode"></video></figure>
+        <figure class="media-item"><img src="./assets/alea-02.webp" width="2400" height="1500" alt="The Add a step sheet in Alea: every step grouped into Layout and flow, Style and Shapes, each with a one-line description" loading="lazy" /></figure>
+      </div>
+      <div class="media-grid media-grid--natural">
+        <figure class="media-item"><img src="./assets/alea-03.webp" width="1650" height="1100" alt="The value picker on a Color step: eight colors, six dice and cell position" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/alea-04.webp" width="1650" height="1100" alt="The Examples menu with thirteen programs and a preview of Quadtree" loading="lazy" /></figure>
+      </div>
+      <div class="media-grid media-grid--wide media-grid--natural">
+        <figure class="media-item"><img src="./assets/alea-05.webp" width="2400" height="1992" alt="Twelve posters from the built-in examples, from 10 PRINT and Truchet to Mask and Kaleido, each made with three to seven steps" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/alea-06.webp" width="2400" height="2120" alt="Nine posters from the same six steps of the Quarters example, one for each roll of the dice" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/alea-07.webp" width="2400" height="1500" alt="Camera mode: seven printed cards found on a table and numbered in reading order, with the poster they make" loading="lazy" /></figure>
+      </div>
+      <div class="media-grid media-grid--natural">
+        <figure class="media-item"><img src="./assets/alea-08.webp" width="1600" height="1200" alt="Printed Alea cards on a wooden table, top to bottom: Grid, Square, Color, Quarter, Color, Rotate and Mirror, with value slips on them" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/alea-09.webp" width="2400" height="1800" alt="The same seven cards with their value slips next to the poster that program prints" loading="lazy" /></figure>
+      </div>
+      <div class="media-grid media-grid--wide media-grid--natural">
+        <figure class="media-item"><img src="./assets/alea-10.webp" width="2400" height="1100" alt="The six A4 sheets of the printable set: step cards with markers, and value slips for numbers, dice and directions" loading="lazy" /></figure>
+      </div>
+    </section>
+  </main>
+
+  <related-projects></related-projects>
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+  <script src="./components/related-projects.js" type="module"></script>
+</body>
+</html>
