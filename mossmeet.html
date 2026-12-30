@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mossmeet — Lomz</title>
+  <meta name="description" content="Mossmeet is a cozy multiplayer island in your browser: fish, forage, cook by the fire, sail a boat and hang out with friends. A free game by Lomz." />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Mossmeet — Lomz" />
+  <meta property="og:description" content="Mossmeet is a cozy multiplayer island in your browser: fish, forage, cook by the fire, sail a boat and hang out with friends. A free game by Lomz." />
+  <meta property="og:image" content="https://lomz.net/assets/mossmeet-02.webp" />
+  <meta property="og:url" content="https://lomz.net/mossmeet.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lomz — Art × Technology" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mossmeet — Lomz" />
+  <meta name="twitter:description" content="Mossmeet is a cozy multiplayer island in your browser: fish, forage, cook by the fire, sail a boat and hang out with friends. A free game by Lomz." />
+  <meta name="twitter:image" content="https://lomz.net/assets/mossmeet-02.webp" />
+
+</head>
+<body>
+
+  <site-header></site-header>
+
+  <main>
+    <project-nav></project-nav>
+    <!-- HEADER: title left · body right -->
+    <section class="project container">
+      <div class="split-head">
+        <h1 class="about-lead display-md">Mossmeet</h1>
+        <div class="about-body body-lg">
+          <p>Mossmeet is a cozy multiplayer island that runs in your browser. You are a fox. You fish, pick flowers and catch bugs, cook by the campfire, fill the island's museum, sail your own boat and hang out with whoever is around. Up to 12 players share an island, in a public room or a private one with a code.</p>
+          <p>There are two mysteries to solve, a misty isle of giant mushrooms to climb and glide over, and a mine ten floors deep with a grumpy stone tortoise at the bottom. It is free, with no download and no account.</p>
+          <p>I make it solo in my spare time, in Godot and Blender, and it keeps growing with every update.</p>
+
+          <div class="project-links">
+            <span class="meta-label">Project links</span>
+            <div class="project-links-list">
+              <a href="https://lomzart.itch.io/mossmeet" target="_blank" rel="noopener noreferrer">Play Mossmeet in the browser ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA: banner full width, then screenshots two per row at their own 16:9 -->
+    <section class="project-media container">
+      <div class="media-grid media-grid--wide media-grid--natural">
+        <figure class="media-item"><img src="./assets/mossmeet-01.webp" width="1920" height="560" alt="Mossmeet, a cozy island to share with friends: the logo over the harbor" /></figure>
+      </div>
+      <div class="media-grid media-grid--natural">
+        <figure class="media-item"><img src="./assets/mossmeet-02.webp" width="1920" height="1080" alt="The harbor: sailing boats tied up along wooden piers, with the market and trees behind" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-03.webp" width="1920" height="1080" alt="The market square with stalls, bunting and a maypole, and foxes walking around" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-04.webp" width="1920" height="1080" alt="The red and white lighthouse on a cliff above the sea" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-05.webp" width="1920" height="1080" alt="The museum, a domed building with a round plaza in front" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-06.webp" width="1920" height="1080" alt="Four foxes chatting in the market square under strings of flags" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-07.webp" width="1920" height="1080" alt="Clover's cottage with a flower garden and a white fence" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-08.webp" width="1920" height="1080" alt="Fishing from the shore: the catch bar shows a fish tugging on the line" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-09.webp" width="1920" height="1080" alt="A sailing boat with a cabin, out on open water near the lighthouse" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-10.webp" width="1920" height="1080" alt="A player's house with an orange roof and a small garden" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-11.webp" width="1920" height="1080" alt="Inside the museum aquarium, with fish swimming behind glass" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-12.webp" width="1920" height="1080" alt="Two foxes playing Four in a row at a table by the museum" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-13.webp" width="1920" height="1080" alt="Two foxes skipping stones on the beach at sunset" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-14.webp" width="1920" height="1080" alt="Spore Landing on the Foggy Isle, a village among giant mushrooms" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-15.webp" width="1920" height="1080" alt="A fox gliding down from a giant mushroom on a mushroom-cap glider" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-16.webp" width="1920" height="1080" alt="The Foggy Isle at night, with glowing mushrooms and foxes around a campfire" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-17.webp" width="1920" height="1080" alt="The old stone steps, a temple ruin decorated with flags" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-18.webp" width="1920" height="1080" alt="The lighthouse at night, its beam sweeping across the sea" loading="lazy" /></figure>
+        <figure class="media-item"><img src="./assets/mossmeet-19.webp" width="1920" height="1080" alt="Four foxes facing Old Cobble, the stone tortoise at the bottom of the mine" loading="lazy" /></figure>
+      </div>
+    </section>
+  </main>
+
+  <related-projects></related-projects>
+  <site-footer></site-footer>
+
+  <script src="./components/header.js" type="module"></script>
+  <script src="./components/footer.js" type="module"></script>
+  <script src="./components/related-projects.js" type="module"></script>
+</body>
+</html>
